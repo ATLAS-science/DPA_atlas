@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,dpa2018.txt
+1,2018,talk,Organizing committee,Neville Grech (organizer); Magnus Madsen (organizer); Max Schäfer (organizer),Organizers,,dpa2018.txt
+1,2018,session,Programme,,,,dpa2018.txt
+1,2018,talk,Program Analysis with Flix,Magnus Madsen,Programme,,dpa2018.txt
+1,2018,talk,IncAL - Incrementalizing Lattice-Based Program Analyses,Tamás Szabó; Gábor Bergmann; Sebastian Erdweg; Markus Voelter,Programme,,dpa2018.txt
+1,2018,talk,Simple encoding of lattices in Datalog,Rei Thiessen,Programme,,dpa2018.txt
+1,2018,talk,MadMax: Surviving Out-of-Gas Conditions in Ethereum Smart Contracts,Neville Grech,Programme,,dpa2018.txt
+1,2018,talk,"Declarative Static Analysis and Zombies (ok, Soundness)",Yannis Smaragdakis,Programme,,dpa2018.txt
+1,2018,talk,Scalable Logic Defined Static Analysis with Soufflé,Pavle Subotic,Programme,,dpa2018.txt
+1,2018,talk,Horn Clause-based Program Analysis with CiaoPP,Manuel V. Hermenegildo,Programme,,dpa2018.txt
+1,2018,talk,QL + LGTM = Declarative Program Analysis for the Masses,Max Schäfer,Programme,,dpa2018.txt
+2,2019,session,Organizers,,,,dpa2019.txt
+2,2019,talk,Organizing committee,Neville Grech (organizer); Magnus Madsen (organizer); Max Schäfer (organizer),Organizers,,dpa2019.txt
+2,2019,session,Programme,,,,dpa2019.txt
+2,2019,talk,The K Framework,Sandeep Dasgupta,Programme,,dpa2019.txt
+2,2019,talk,MetaDL and Beyond: Custom Program Analyses in Datalog,Christoph Reichenbach,Programme,,dpa2019.txt
+2,2019,talk,Datafun: A higher-order functional Datalog,Michael Arntzenius,Programme,,dpa2019.txt
+2,2019,talk,Fast and Precise Disassembly using Datalog,Vineeth Kashyap,Programme,,dpa2019.txt
+2,2019,talk,Gigahorse: Thorough Smart Contract Decompilation and Security Analyses,Neville Grech,Programme,,dpa2019.txt
+2,2019,talk,"Now You See Me, Now You Don't: Querying with Hybrid Temporal Logic",Mistral Contrastin,Programme,,dpa2019.txt
+2,2019,talk,Assertion-based Guidance of Top-down Horn Clause-based Analysis in CiaoPP,Manuel V. Hermenegildo,Programme,,dpa2019.txt
+2,2019,talk,Tunable abstract abstract machines,Thomas Gilray,Programme,,dpa2019.txt
+2,2019,talk,Precise Program Reasoning using Probabilistic Methods,Mukund Raghothaman,Programme,,dpa2019.txt
+2,2019,talk,Variant analysis with QL,Max Schäfer,Programme,,dpa2019.txt

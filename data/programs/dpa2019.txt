@@ -1,0 +1,17 @@
+# DPA 2019, held with PLDI 2019
+# source: https://pldi19.sigplan.org/home/dpa-2019 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Neville Grech {Neville Grech Dblpgcxjbbg} [organizer]; Magnus Madsen {Magnus Madsen Dblpedxbaaic} [organizer]; Max Schäfer {Max Schäfer Dblpjbxfae} [organizer]
+@session Programme | 
+@talk The K Framework | Sandeep Dasgupta {Sandeep Dasgupta Dblpfgxbbeji}
+@talk MetaDL and Beyond: Custom Program Analyses in Datalog | Christoph Reichenbach {Christoph Reichenbach Dblpjixefch}
+@talk Datafun: A higher-order functional Datalog | Michael Arntzenius {Michael Arntzenius Dblpbiexiddj}
+@talk Fast and Precise Disassembly using Datalog | Vineeth Kashyap {Vineeth Kashyap Dblpcjxjgji}
+@talk Gigahorse: Thorough Smart Contract Decompilation and Security Analyses | Neville Grech {Neville Grech Dblpgcxjbbg}
+@talk Now You See Me, Now You Don't: Querying with Hybrid Temporal Logic | Mistral Contrastin {Mistral Contrastin Dblpbhdxihhe}
+@talk Assertion-based Guidance of Top-down Horn Clause-based Analysis in CiaoPP | Manuel V. Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}
+@talk Tunable abstract abstract machines | Thomas Gilray {Thomas Gilray Dblpbcgxejie}
+@talk Precise Program Reasoning using Probabilistic Methods | Mukund Raghothaman {Mukund Raghothaman Dblpadxbafei}
+@talk Variant analysis with QL | Max Schäfer {Max Schäfer Dblpjbxfae}

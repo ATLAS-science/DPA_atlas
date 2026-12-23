@@ -1,0 +1,26 @@
+# One row per programme item of DPA. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	Organizing committee	Neville Grech [organizer]#62/9116;Magnus Madsen [organizer]#43/10082;Max Schäfer [organizer]#91/504	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	session	Programme		https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	Program Analysis with Flix	Magnus Madsen#43/10082	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	IncAL - Incrementalizing Lattice-Based Program Analyses	Tamás Szabó#55/6968;Gábor Bergmann#76/4726;Sebastian Erdweg#69/9170;Markus Voelter#73/741	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	Simple encoding of lattices in Datalog	Rei Thiessen#201/4855	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	MadMax: Surviving Out-of-Gas Conditions in Ethereum Smart Contracts	Neville Grech#62/9116	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	Declarative Static Analysis and Zombies (ok, Soundness)	Yannis Smaragdakis#s/YSmaragdakis	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	Scalable Logic Defined Static Analysis with Soufflé	Pavle Subotic#124/8970	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	Horn Clause-based Program Analysis with CiaoPP	Manuel V. Hermenegildo#h/ManuelVHermenegildo	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2018	talk	QL + LGTM = Declarative Program Analysis for the Masses	Max Schäfer#91/504	https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers
+2019	session	Organizers		https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Organizing committee	Neville Grech [organizer]#62/9116;Magnus Madsen [organizer]#43/10082;Max Schäfer [organizer]#91/504	https://pldi19.sigplan.org/home/dpa-2019
+2019	session	Programme		https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	The K Framework	Sandeep Dasgupta#56/11498	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	MetaDL and Beyond: Custom Program Analyses in Datalog	Christoph Reichenbach#98/4527	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Datafun: A higher-order functional Datalog	Michael Arntzenius#184/8339	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Fast and Precise Disassembly using Datalog	Vineeth Kashyap#29/9698	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Gigahorse: Thorough Smart Contract Decompilation and Security Analyses	Neville Grech#62/9116	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Now You See Me, Now You Don't: Querying with Hybrid Temporal Logic	Mistral Contrastin#173/8774	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Assertion-based Guidance of Top-down Horn Clause-based Analysis in CiaoPP	Manuel V. Hermenegildo#h/ManuelVHermenegildo	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Tunable abstract abstract machines	Thomas Gilray#126/4984	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Precise Program Reasoning using Probabilistic Methods	Mukund Raghothaman#03/10548	https://pldi19.sigplan.org/home/dpa-2019
+2019	talk	Variant analysis with QL	Max Schäfer#91/504	https://pldi19.sigplan.org/home/dpa-2019

@@ -1,0 +1,22 @@
+# Settings of the DPA atlas. Read by tools/build_atlas.py.
+id: dpa
+short: "DPA"
+name: "Workshop on Declarative Program Analysis"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DPA_atlas
+site: https://atlas-science.github.io/DPA_atlas/
+intro: >-
+  Every circle is a person who took part in DPA, the Workshop on Declarative Program Analysis:
+  a workshop on program analysis in the declarative style: you say what you want to know about a program, and the computer decides how to find it.
+  It met with ECOOP and ISSTA in 2018 and with PLDI in 2019.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers, https://pldi19.sigplan.org/home/dpa-2019).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
