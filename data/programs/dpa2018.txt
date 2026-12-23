@@ -1,0 +1,15 @@
+# DPA 2018, held with ECOOP 2018
+# source: https://conf.researchr.org/track/ecoop-issta-2018/dpa-2018-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Neville Grech {Neville Grech Dblpgcxjbbg} [organizer]; Magnus Madsen {Magnus Madsen Dblpedxbaaic} [organizer]; Max Schäfer {Max Schäfer Dblpjbxfae} [organizer]
+@session Programme | 
+@talk Program Analysis with Flix | Magnus Madsen {Magnus Madsen Dblpedxbaaic}
+@talk IncAL - Incrementalizing Lattice-Based Program Analyses | Tamás Szabó {Tamás Szabó Dblpffxgjgi}; Gábor Bergmann {Gábor Bergmann Dblphgxehcg}; Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha}; Markus Voelter {Markus Voelter Dblphdxheb}
+@talk Simple encoding of lattices in Datalog | Rei Thiessen {Rei Thiessen Dblpcabxeiff}
+@talk MadMax: Surviving Out-of-Gas Conditions in Ethereum Smart Contracts | Neville Grech {Neville Grech Dblpgcxjbbg}
+@talk Declarative Static Analysis and Zombies (ok, Soundness) | Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
+@talk Scalable Logic Defined Static Analysis with Soufflé | Pavle Subotic {Pavle Subotic Dblpbcexijha}
+@talk Horn Clause-based Program Analysis with CiaoPP | Manuel V. Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}
+@talk QL + LGTM = Declarative Program Analysis for the Masses | Max Schäfer {Max Schäfer Dblpjbxfae}
